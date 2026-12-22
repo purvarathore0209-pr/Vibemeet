@@ -1,0 +1,641 @@
+
+/* Meeting room ka main background */
+.meeting-room {
+  min-height: 100vh;
+  background: #171923;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header styling */
+.meeting-header {
+  padding: 18px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #202433;
+}
+
+.meeting-header h2 {
+  margin: 0;
+  color: #7c83fd;
+}
+
+.meeting-header span {
+  color: #ddd;
+  font-size: 14px;
+}
+
+/* Video section */
+.video-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.video-placeholder {
+  width: 80%;
+  max-width: 700px;
+  min-height: 350px;
+  background: #292e3e;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #656cf0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+.video-placeholder h3 {
+  margin: 5px;
+}
+
+.video-placeholder p {
+  color: #bbb;
+}
+
+/* Meeting buttons */
+.meeting-controls {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 25px;
+  flex-wrap: wrap;
+}
+
+.meeting-controls button {
+  border: none;
+  border-radius: 8px;
+  padding: 13px 20px;
+  background: #343b50;
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.meeting-controls button:hover {
+  background: #505a75;
+}
+
+/* End meeting button */
+.meeting-controls .leave-btn {
+  background: #e63946;
+}
+
+.meeting-controls .leave-btn:hover {
+  background: #c82333;
+}
+
+/* Mobile responsive design */
+@media (max-width: 600px) {
+  .meeting-header {
+    padding: 15px;
+  }
+
+  .video-placeholder {
+    width: 100%;
+    min-height: 300px;
+  }
+
+  .meeting-controls {
+    gap: 10px;
+  }
+}
+
+/* Local Camera Video */
+.local-video {
+  width: 100%;
+  max-width: 700px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #111;
+}
+
+/* Camera Error */
+.camera-error {
+  color: #ff4d4d;
+  margin-top: 10px;
+  text-align: center;
+}
+
+/* Video Placeholder */
+.video-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Screen Sharing Preview */
+.screen-preview {
+  width: 100%;
+  text-align: center;
+  padding: 15px;
+}
+
+.screen-video {
+  width: 100%;
+  max-width: 900px;
+  max-height: 500px;
+  object-fit: contain;
+  background: #111;
+  border-radius: 12px;
+}
+
+/* Camera Preview */
+.local-video {
+  width: 100%;
+  max-width: 700px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #111;
+}
+
+.camera-error {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Video area mein multiple participants */
+.video-area {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+/* Local aur remote video container */
+.video-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Video preview */
+.local-video {
+  width: 100%;
+  max-width: 500px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #111;
+}
+
+/* Screen sharing preview */
+.screen-video {
+  width: 100%;
+  max-width: 700px;
+  max-height: 450px;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #111;
+}
+
+/* Camera OFF avatar */
+.user-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: #444;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 40px;
+}
+
+/* Error message */
+.camera-error {
+  color: red;
+  text-align: center;
+  width: 100%;
+}
+
+/* Meeting Header Actions */
+.meeting-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.meeting-header-actions span {
+  font-weight: 500;
+}
+
+.copy-link-btn {
+  padding: 10px 16px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.copy-link-btn:hover {
+  background: #4338ca;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .meeting-header {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .meeting-header-actions {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}
+
+/* ================= MEETING CONTENT ================= */
+
+.meeting-content {
+  display: flex;
+  align-items: stretch;
+  gap: 20px;
+  width: 100%;
+  min-height: 450px;
+}
+
+.video-area {
+  flex: 1;
+  min-width: 0;
+}
+
+/* ================= CHAT PANEL ================= */
+
+.chat-panel {
+  width: 320px;
+  min-width: 280px;
+  height: 450px;
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  color: #1f2937;
+}
+
+.chat-header {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.chat-header h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.chat-header span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* Chat messages container */
+.chat-messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Empty chat */
+.chat-empty {
+  margin: auto;
+  text-align: center;
+  color: #6b7280;
+}
+
+.chat-empty span {
+  font-size: 35px;
+}
+
+.chat-empty p {
+  font-weight: 600;
+  margin: 8px 0 3px;
+}
+
+/* Individual message */
+.chat-message {
+  max-width: 90%;
+  align-self: flex-start;
+  padding: 10px 12px;
+  background: #f3f4f6;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.chat-message.own-message {
+  align-self: flex-end;
+  background: #e0e7ff;
+}
+
+.chat-message-info {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.chat-message-info strong {
+  color: #4338ca;
+}
+
+.chat-message-info span {
+  color: #6b7280;
+}
+
+.chat-message p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Message input */
+.chat-input-area {
+  display: flex;
+  gap: 8px;
+  padding: 12px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.chat-input-area input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+}
+
+.chat-input-area input:focus {
+  border-color: #4f46e5;
+}
+
+.chat-input-area button {
+  padding: 10px 14px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chat-input-area button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .meeting-content {
+    flex-direction: column;
+  }
+
+  .chat-panel {
+    width: 100%;
+    min-width: 0;
+    height: 350px;
+  }
+}
+/* Recording Button */
+
+.recording-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.recording-active {
+  background: #8b0000;
+  color: white;
+  border: 1px solid red;
+  padding: 12px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  animation: recordingPulse 1.5s infinite;
+}
+
+@keyframes recordingPulse {
+  50% {
+    opacity: 0.65;
+  }
+}
+
+/* =========================================
+   PARTICIPANT MANAGEMENT
+========================================= */
+
+.participants-panel {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 15px;
+}
+
+.participants-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.participants-header h3 {
+  font-size: 17px;
+  margin: 0;
+  color: #222;
+}
+
+.participants-header span {
+  background: #e8f5e9;
+  color: #16833b;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.participants-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.participant-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 9px;
+  border-radius: 8px;
+  background: #f8fafc;
+}
+
+.participant-details {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+}
+
+.participant-avatar {
+  width: 35px;
+  height: 35px;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-weight: bold;
+}
+
+.participant-name-role {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.participant-name-role strong {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.host-label {
+  color: #16833b;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.participants-empty {
+  color: #777;
+  font-size: 13px;
+  text-align: center;
+}
+
+.remove-participant-btn {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 10px;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.remove-participant-btn:hover {
+  background: #fecaca;
+}
+
+@media (max-width: 600px) {
+  .participants-panel {
+    padding: 10px;
+  }
+
+  .participants-list {
+    max-height: 140px;
+  }
+}
+/* Waiting Room Screen */
+.waiting-room-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.waiting-room-card {
+  width: min(90%, 450px);
+  margin: auto;
+  padding: 40px 25px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.waiting-room-icon {
+  font-size: 55px;
+  margin-bottom: 15px;
+}
+
+.waiting-room-card h2 {
+  margin-bottom: 12px;
+}
+
+.waiting-room-card p {
+  color: #666;
+}
+
+.waiting-room-hint {
+  font-size: 13px;
+  margin: 15px 0 25px;
+}
+
+/* Host Join Requests */
+.waiting-requests-panel {
+  padding: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+.waiting-request-actions {
+  display: flex;
+  gap: 6px;
+}
+
+.admit-participant-btn,
+.reject-participant-btn {
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  color: white;
+}
+
+.admit-participant-btn {
+  background: #16a34a;
+}
+
+.reject-participant-btn {
+  background: #dc2626;
+}

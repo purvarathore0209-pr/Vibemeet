@@ -1,0 +1,487 @@
+
+/* ================= GLOBAL CSS ================= */
+
+/* Sabhi elements ki default spacing remove */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Page ko smooth scrolling dena */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Complete website ki basic styling */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8faff;
+  color: #172554;
+}
+
+/* Main App container */
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+
+/* ================= NAVBAR SECTION ================= */
+
+.navbar {
+  width: 100%;
+  padding: 22px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+}
+
+/* Website logo */
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: #172554;
+}
+
+/* Logo ka V letter */
+.logo span {
+  background-color: #5146e5;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 10px;
+  margin-right: 5px;
+}
+
+/* Navbar ke links */
+.nav-links {
+  display: flex;
+  gap: 35px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #5146e5;
+}
+
+/* Login aur Signup buttons ka container */
+.nav-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+/* Common button styling */
+.nav-buttons button {
+  padding: 11px 22px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Login button */
+.login-btn {
+  background-color: white;
+  color: #5146e5;
+  border: 1px solid #5146e5;
+}
+
+/* Signup button */
+.signup-btn {
+  background-color: #5146e5;
+  color: white;
+  border: 1px solid #5146e5;
+}
+
+
+/* ================= HERO SECTION ================= */
+
+.hero {
+  min-height: 580px;
+  padding: 70px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  background: linear-gradient(120deg, #eef2ff, #f8faff);
+}
+
+/* Hero ka left content */
+.hero-content {
+  max-width: 520px;
+}
+
+/* Small tagline */
+.tagline {
+  display: inline-block;
+  color: #5146e5;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+/* Main heading */
+.hero-content h1 {
+  font-size: 55px;
+  line-height: 1.15;
+  color: #172554;
+  margin-bottom: 22px;
+}
+
+/* Heading ka highlighted word */
+.hero-content h1 span {
+  color: #5146e5;
+}
+
+/* Hero description */
+.hero-content p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #64748b;
+  margin-bottom: 28px;
+}
+
+/* Hero buttons ka container */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Primary aur Secondary buttons */
+.hero-buttons button {
+  padding: 15px 25px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Start Meeting button */
+.primary-btn {
+  background-color: #5146e5;
+  color: white;
+  border: 1px solid #5146e5;
+}
+
+/* Join Meeting button */
+.secondary-btn {
+  background-color: white;
+  color: #5146e5;
+  border: 1px solid #5146e5;
+}
+
+/* Button hover effect */
+.primary-btn:hover,
+.signup-btn:hover {
+  background-color: #3e35bd;
+}
+
+.secondary-btn:hover,
+.login-btn:hover {
+  background-color: #eef2ff;
+}
+
+/* Hero ke neeche highlights */
+.hero-info {
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+  color: #475569;
+  font-size: 14px;
+}
+
+
+/* ================= MEETING PREVIEW ================= */
+
+/* Right side meeting preview area */
+.hero-image {
+  width: 48%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Meeting card */
+.meeting-card {
+  width: 100%;
+  max-width: 470px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(40, 50, 100, 0.13);
+}
+
+/* Meeting card header */
+.meeting-header {
+  display: flex;
+  justify-content: space-between;
+  color: #475569;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+/* Live meeting text */
+.meeting-header span:first-child {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+/* Participants ka grid layout */
+.video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+/* Individual participant box */
+.video-person {
+  min-height: 145px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Participant backgrounds */
+.person-one {
+  background-color: #c7d2fe;
+}
+
+.person-two {
+  background-color: #bfdbfe;
+}
+
+.person-three {
+  background-color: #ddd6fe;
+}
+
+.person-four {
+  background-color: #bae6fd;
+}
+
+/* Participant avatar emoji */
+.avatar {
+  font-size: 42px;
+}
+
+/* Meeting control buttons */
+.meeting-controls {
+  display: flex;
+  justify-content: center;
+  gap: 17px;
+  margin-top: 20px;
+}
+
+.meeting-controls span {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #eef2ff;
+  font-size: 16px;
+}
+
+/* End call button */
+.meeting-controls .end-call {
+  background-color: #ef4444;
+  color: white;
+}
+
+
+/* ================= FEATURES SECTION ================= */
+
+.features {
+  padding: 85px 8%;
+  text-align: center;
+  background-color: white;
+}
+
+/* Features heading */
+.features h2 {
+  font-size: 35px;
+  color: #172554;
+  margin-bottom: 15px;
+}
+
+/* Features description */
+.section-subtitle {
+  color: #64748b;
+  font-size: 16px;
+  margin-bottom: 45px;
+}
+
+/* Feature cards ka container */
+.feature-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Individual feature card */
+.feature-card {
+  width: 30%;
+  min-width: 220px;
+  padding: 35px 25px;
+  border-radius: 14px;
+  background-color: #f8faff;
+  border: 1px solid #e2e8f0;
+  transition: 0.3s;
+}
+
+/* Card hover effect */
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(40, 50, 100, 0.1);
+}
+
+/* Feature icon */
+.feature-icon {
+  font-size: 40px;
+  margin-bottom: 18px;
+}
+
+/* Feature title */
+.feature-card h3 {
+  color: #172554;
+  margin-bottom: 12px;
+  font-size: 19px;
+}
+
+/* Feature description */
+.feature-card p {
+  color: #64748b;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+
+/* ================= FOOTER SECTION ================= */
+
+footer {
+  padding: 45px 8%;
+  text-align: center;
+  background-color: #172554;
+  color: white;
+}
+
+/* Footer website name */
+footer h2 {
+  font-size: 27px;
+  margin-bottom: 12px;
+}
+
+/* Footer description */
+footer p {
+  color: #cbd5e1;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablet aur small laptop screens */
+@media (max-width: 850px) {
+
+  .navbar {
+    padding: 20px 5%;
+  }
+
+  .hero {
+    padding: 55px 5%;
+    gap: 30px;
+  }
+
+  .hero-content h1 {
+    font-size: 43px;
+  }
+
+  .hero-image {
+    width: 45%;
+  }
+
+  .video-person {
+    min-height: 120px;
+  }
+
+  .feature-card {
+    width: 45%;
+  }
+}
+
+
+/* Mobile screens */
+@media (max-width: 600px) {
+
+  /* Navbar ko vertically arrange karna */
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .nav-links {
+    gap: 20px;
+  }
+
+  .nav-buttons {
+    justify-content: center;
+  }
+
+  /* Hero section mobile par vertical */
+  .hero {
+    flex-direction: column;
+    padding: 50px 6%;
+    text-align: center;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero-content h1 {
+    font-size: 38px;
+  }
+
+  .hero-buttons,
+  .hero-info {
+    justify-content: center;
+  }
+
+  .hero-image {
+    width: 100%;
+  }
+
+  /* Features mobile par one column */
+  .features {
+    padding: 60px 6%;
+  }
+
+  .features h2 {
+    font-size: 28px;
+  }
+
+  .feature-card {
+    width: 100%;
+  }
+
+  footer {
+    padding: 35px 6%;
+  }
+}

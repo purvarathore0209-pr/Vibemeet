@@ -1,0 +1,98 @@
+
+/* Login page ka complete background */
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #eef2ff, #dbeafe);
+}
+
+/* Login form ka white card */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background-color: white;
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Website name */
+.login-card h1 {
+  text-align: center;
+  color: #5146e5;
+  margin-bottom: 25px;
+}
+
+/* Login heading */
+.login-card h2 {
+  color: #172554;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+/* Subtitle */
+.login-subtitle {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 30px;
+}
+
+/* Form labels */
+.login-card label {
+  display: block;
+  margin-bottom: 8px;
+  color: #334155;
+  font-weight: bold;
+}
+
+/* Email aur password input */
+.login-card input {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+/* Input focus effect */
+.login-card input:focus {
+  border-color: #5146e5;
+}
+
+/* Login button */
+.login-card button {
+  width: 100%;
+  padding: 14px;
+  background-color: #5146e5;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Button hover effect */
+.login-card button:hover {
+  background-color: #3e35bd;
+}
+
+/* Signup text */
+.signup-text {
+  text-align: center;
+  margin-top: 25px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Signup link */
+.signup-text a {
+  color: #5146e5;
+  font-weight: bold;
+  text-decoration: none;
+}
